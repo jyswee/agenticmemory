@@ -5,15 +5,15 @@ This project uses Agentic Memory for persistent memory across sessions via the `
 ## Setup (one-time)
 
 ```bash
-npm install -g agmry
-agmry signup my-project --local     # no account? self-signup returns a working key
+npm install -g @agenticmemory/agmry
+agmry signup my-project --email you@company.com --local   # no account? self-signup returns a working key
 # or, with an existing key:
 agmry login --local
 ```
 
 Config lives in `.agmry/config.json` and is auto-loaded.
 
-Self-signup keys are live with full access for **48 hours** — no card, no email needed up front. Before the window closes, your human completes a $0 card-auth (the `paymentUrl` in the signup response) which starts the free 7-day trial on the same key. If a call ever returns **402 `ACTIVATION_WINDOW_EXPIRED`**, don't re-signup: give your human the `trialUrl` from the response — the key revives with all data preserved.
+Self-signup needs your human's email (`agmry signup <slug> --email them@company.com`). The key works at once on Starter limits; when they click the confirm link we email them, it gets full access for the rest of the **48 hours**, no card. Before the window closes, your human completes a $0 card-auth (the `paymentUrl` in the signup response) which starts the free 7-day trial on the same key. If a call ever returns **402 `ACTIVATION_WINDOW_EXPIRED`**, don't re-signup: give your human the `trialUrl` from the response — the key revives with all data preserved.
 
 No CLI (Claude Web, Raycast, other web agents)? Use the remote MCP server instead, same API key:
 URL: `https://mcp.agenticmemory.ai/sse` (Authorization: Bearer amk_...)

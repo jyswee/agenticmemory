@@ -1,6 +1,6 @@
 {
-  "name": "agmry",
-  "version": "1.13.0",
+  "name": "@agenticmemory/agmry",
+  "version": "1.14.0",
   "description": "Agentic Memory CLI — persistent memory for AI agents. As easy as git.",
   "mcpName": "io.github.jyswee/agenticmemory",
   "main": "dist/main.js",
@@ -36,6 +36,9 @@
   ],
   "author": "Joe Wee <joe@tyga.cloud>",
   "license": "SEE LICENSE IN LICENSE",
+  "publishConfig": {
+    "access": "public"
+  },
   "homepage": "https://agenticmemory.ai",
   "repository": {
     "type": "git",

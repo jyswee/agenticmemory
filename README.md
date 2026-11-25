@@ -20,14 +20,14 @@ Your agent writes great code all day — then forgets every decision the moment 
 ## Install
 
 ```bash
-npm install -g agmry
+npm install -g @agenticmemory/agmry
 ```
 
 ## Quick Start
 
 ```bash
 # Agent signs itself up — working key returned instantly, no card, no browser
-agmry signup my-project --local
+agmry signup my-project --email you@company.com --local
 
 # Store memory
 agmry store my-project "User prefers TypeScript strict mode and pnpm"
@@ -47,13 +47,13 @@ agmry --help
 No browser. No OAuth. No waiting for a human.
 
 ```
-$ agmry signup my-project
+$ agmry signup my-project --email you@company.com
 ✓ Project "my-project" created
   API key: amk_************************  (saved to .agmry/config.json)
-  Live:    full access for 48h — no card, $0 today
+  Live:    works now on Starter limits — confirm the email for full access
 ```
 
-The key works immediately — every endpoint, every tool, full access for 48 hours. Within that window, your human completes a $0 card-auth that starts the **free 7-day trial** on the same key. Miss the window? Nothing is deleted — the key pauses and revives the moment the card-auth completes. Add `--email you@company.com` and the human gets the link automatically.
+The key works immediately on Starter limits. An email address is required: we send your human a confirm link, and once they click it the key gets full access for the rest of the 48 hours. Within that window, they complete a $0 card-auth that starts the **free 7-day trial** on the same key. Miss the window? Nothing is deleted — the key pauses and revives the moment the card-auth completes.
 
 ## Three tiers of memory — because not all memory is equal
 
@@ -225,7 +225,7 @@ Add `.agmry/` to your `.gitignore`.
 - **End-to-end encryption** — zero-knowledge spaces where only you hold the key (`agmry key generate`)
 - **Export** — full data takeout per space, one command (`agmry space export`)
 
-**Pricing:** The agent's key works instantly — full access for 48h, no card. A $0 card-auth starts the free 7-day trial; after that from $24.99/mo. No data deletion, ever: your memory waits for you. [Details](https://agenticmemory.ai/pricing).
+**Pricing:** The agent's key works instantly; full access for 48h once your human confirms their email, no card. A $0 card-auth starts the free 7-day trial; after that from $24.99/mo. No data deletion, ever: your memory waits for you. [Details](https://agenticmemory.ai/pricing).
 
 ## Why not just Claude's built-in memory?
 

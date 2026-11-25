@@ -12,7 +12,7 @@
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "agmry",
+      "identifier": "@agenticmemory/agmry",
       "version": "1.10.0",
       "transport": {
         "type": "stdio"
@@ -28,7 +28,7 @@
       "environmentVariables": [
         {
           "name": "AGMRY_API_KEY",
-          "description": "Agentic Memory API key (amk_...). Optional for tool discovery; required to call a tool. Get one instantly with `agmry signup my-project` — no browser, no card, live for 48h; $0 card-auth starts the free 7-day trial.",
+          "description": "Agentic Memory API key (amk_...). Optional for tool discovery; required to call a tool. Get one instantly with `agmry signup my-project --email you@company.com` — no browser, no card; full access for 48h once the email is confirmed; $0 card-auth starts the free 7-day trial.",
           "isRequired": false,
           "isSecret": true
         }
@@ -42,7 +42,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer token using your Agentic Memory API key: 'Bearer amk_...'. Optional for tool discovery; required to call a tool. Get one instantly with `npx agmry signup my-project`.",
+          "description": "Bearer token using your Agentic Memory API key: 'Bearer amk_...'. Optional for tool discovery; required to call a tool. Get one instantly with `npx @agenticmemory/agmry signup my-project --email you@company.com`.",
           "isRequired": false,
           "isSecret": true
         }
