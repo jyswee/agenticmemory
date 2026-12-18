@@ -1,7 +1,7 @@
 # agmry
 
-[![npm version](https://img.shields.io/npm/v/agmry.svg)](https://www.npmjs.com/package/agmry)
-[![MCP](https://img.shields.io/badge/MCP-17_tools-blue)](https://agenticmemory.ai/quickstart)
+[![npm version](https://img.shields.io/npm/v/@agenticmemory/agmry.svg)](https://www.npmjs.com/package/@agenticmemory/agmry)
+[![MCP](https://img.shields.io/badge/MCP-46_tools-blue)](https://agenticmemory.ai/quickstart)
 [![Remote MCP](https://img.shields.io/badge/remote_MCP-mcp.agenticmemory.ai-8b5cf6)](#remote-mcp--zero-install)
 [![smithery badge](https://smithery.ai/badge/jyswee/agenticmemory)](https://smithery.ai/servers/jyswee/agenticmemory)
 

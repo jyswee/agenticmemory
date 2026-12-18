@@ -6,14 +6,14 @@
     "url": "https://github.com/jyswee/agenticmemory",
     "source": "github"
   },
-  "version": "1.10.0",
+  "version": "1.18.1",
   "websiteUrl": "https://agenticmemory.ai",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@agenticmemory/agmry",
-      "version": "1.10.0",
+      "version": "1.18.1",
       "transport": {
         "type": "stdio"
       },
