@@ -13,7 +13,7 @@ agmry login --local
 
 Config lives in `.agmry/config.json` and is auto-loaded.
 
-Self-signup needs your human's email (`agmry signup <slug> --email them@company.com`). The key works at once on Starter limits; when they click the confirm link we email them, it gets full access for the rest of the **48 hours**, no card. Before the window closes, your human completes a $0 card-auth (the `paymentUrl` in the signup response) which starts the free 7-day trial on the same key. If a call ever returns **402 `ACTIVATION_WINDOW_EXPIRED`**, don't re-signup: give your human the `trialUrl` from the response — the key revives with all data preserved.
+Self-signup needs your human's email (`agmry signup <slug> --email them@company.com`). The key it returns works once your human adds a card at the `trialUrl` in the response ($0 today: Pro with **7 days free**, then $24.99/mo unless cancelled). Until then every call returns **402 `CARD_REQUIRED`** — don't re-signup: give your human the `trialUrl`; the same key switches on the moment the card passes.
 
 No CLI (Claude Web, Raycast, other web agents)? Use the remote MCP server instead, same API key:
 URL: `https://mcp.agenticmemory.ai/sse` (Authorization: Bearer amk_...)

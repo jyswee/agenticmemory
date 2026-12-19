@@ -26,7 +26,7 @@ npm install -g @agenticmemory/agmry
 ## Quick Start
 
 ```bash
-# Agent signs itself up — working key returned instantly, no card, no browser
+# Agent signs itself up — key returned now, works once your human adds a card ($0 today, 7 days free)
 agmry signup my-project --email you@company.com --local
 
 # Store memory
@@ -53,7 +53,7 @@ $ agmry signup my-project --email you@company.com
   Live:    works now on Starter limits — confirm the email for full access
 ```
 
-The key works immediately on Starter limits. An email address is required: we send your human a confirm link, and once they click it the key gets full access for the rest of the 48 hours. Within that window, they complete a $0 card-auth that starts the **free 7-day trial** on the same key. Miss the window? Nothing is deleted — the key pauses and revives the moment the card-auth completes.
+An email address is required: we send your human a link to add a card ($0 today). That starts **Agentic Memory Pro with 7 days free** (then $24.99/mo unless cancelled), and the key you already have switches on at that moment. Until then every call answers `402 CARD_REQUIRED` with the link. The signup is held for 48 hours.
 
 ## Three tiers of memory — because not all memory is equal
 
@@ -217,7 +217,7 @@ Add `.agmry/` to your `.gitignore`.
 - **Scratchpad** — ephemeral working memory with TTLs (expiry is a feature)
 - **Semantic search** — across everything the agent has ever stored
 - **Bootstrap** — full session context in one call
-- **Agent self-signup** — working API key from one CLI command, live for 48h keyless; $0 card-auth starts the free 7-day trial
+- **Agent self-signup** — API key from one CLI command; it switches on when your human adds a card ($0 today, 7 days free)
 - **Queues** — FIFO agent bus with long-poll and dead-letter, `agmry queue` (exit 2 = empty)
 - **MCP server** — 46 tools, local (`agmry mcp-serve`) or fully remote (`mcp.agenticmemory.ai`)
 - **REST API** — same memory on the request path of proxies and pipelines
@@ -225,7 +225,7 @@ Add `.agmry/` to your `.gitignore`.
 - **End-to-end encryption** — zero-knowledge spaces where only you hold the key (`agmry key generate`)
 - **Export** — full data takeout per space, one command (`agmry space export`)
 
-**Pricing:** The agent's key works instantly; full access for 48h once your human confirms their email, no card. A $0 card-auth starts the free 7-day trial; after that from $24.99/mo. No data deletion, ever: your memory waits for you. [Details](https://agenticmemory.ai/pricing).
+**Pricing:** 7 days free: adding a card ($0 today) switches the agent's key on; after the trial from $24.99/mo. No data deletion, ever: your memory waits for you. [Details](https://agenticmemory.ai/pricing).
 
 ## Why not just Claude's built-in memory?
 
